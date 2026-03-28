@@ -20,7 +20,7 @@ const testimonials = [
     designation: "Mother of Aarav, Grade 3",
     category: "primary",
     rating: 5,
-    quote: "Angels Palace has transformed our son's approach to learning. The teachers don't just teach - they inspire. Aarav now comes home excited to share what he learned, and his curiosity has grown exponentially.",
+    quote: "A Square Devs has transformed our son's approach to learning. The teachers don't just teach - they inspire. Aarav now comes home excited to share what he learned, and his curiosity has grown exponentially.",
     image: "/images/parents/parent-1.jpg",
   },
   {
@@ -38,7 +38,7 @@ const testimonials = [
     designation: "Mother of Advika, Pre-K",
     category: "preschool",
     rating: 5,
-    quote: "As first-time parents, we were anxious about preschool. The warmth and care at Angels Palace exceeded our expectations. Advika loves her teachers and has made wonderful friends.",
+    quote: "As first-time parents, we were anxious about preschool. The warmth and care at A Square Devs exceeded our expectations. Advika loves her teachers and has made wonderful friends.",
     image: "/images/parents/parent-3.jpg",
   },
   {
@@ -47,7 +47,7 @@ const testimonials = [
     designation: "Father of Rohan, Alumni 2022",
     category: "alumni",
     rating: 5,
-    quote: "Rohan graduated from Angels Palace and is now thriving at university. The strong foundation in critical thinking and communication has been invaluable. We're forever grateful.",
+    quote: "Rohan graduated from A Square Devs and is now thriving at university. The strong foundation in critical thinking and communication has been invaluable. We're forever grateful.",
     image: "/images/parents/parent-4.jpg",
   },
   {
@@ -83,7 +83,7 @@ const testimonials = [
     designation: "Father of Emily, Alumni 2020",
     category: "alumni",
     rating: 5,
-    quote: "Emily's time at Angels Palace shaped her into a confident, compassionate young woman. She credits her teachers for inspiring her to pursue medicine. Best decision we ever made.",
+    quote: "Emily's time at A Square Devs shaped her into a confident, compassionate young woman. She credits her teachers for inspiring her to pursue medicine. Best decision we ever made.",
     image: "/images/parents/parent-8.jpg",
   },
 ]
@@ -205,3 +205,4 @@ export function TestimonialsGrid() {
     </section>
   )
 }
+

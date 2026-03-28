@@ -48,7 +48,7 @@ export function TestimonialsHero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6 text-balance"
         >
-          Voices of Our Angels&apos; Community
+          Voices of Our A Square Devs Community
         </motion.h1>
 
         <motion.p
@@ -57,7 +57,7 @@ export function TestimonialsHero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed text-pretty"
         >
-          Discover why families across the globe trust Angels Palace International School 
+          Discover why families across the globe trust A Square Devs 
           for their children&apos;s education. Real stories of partnership, growth, and excellence.
         </motion.p>
       </div>

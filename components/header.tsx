@@ -51,11 +51,8 @@ export function Header() {
             </div>
             <div className="hidden sm:block">
               <h1 className="text-white font-serif text-lg font-bold leading-tight">
-                Angels Palace
+                A Square Devs
               </h1>
-              <p className="text-[#D4AF37] text-xs tracking-wider uppercase">
-                International School
-              </p>
             </div>
           </motion.div>
 

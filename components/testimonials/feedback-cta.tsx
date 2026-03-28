@@ -49,11 +49,11 @@ export function FeedbackCTA() {
                   <Heart className="w-8 h-8 text-[#D4AF37]" />
                 </motion.div>
                 <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4">
-                  Are You an Angels Parent?
+                  Are You an A Square Devs Parent?
                 </h2>
                 <p className="text-white/70 max-w-lg mx-auto">
                   We&apos;d love to hear your story. Share your experience and help other families 
-                  discover the Angels Palace difference.
+                  discover the A Square Devs difference.
                 </p>
               </div>
 
@@ -124,7 +124,7 @@ export function FeedbackCTA() {
                   </label>
                   <Textarea
                     id="message"
-                    placeholder="Share your experience with Angels Palace International School..."
+                    placeholder="Share your experience with A Square Devs..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     rows={5}

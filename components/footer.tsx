@@ -15,11 +15,8 @@ export function Footer() {
               </div>
               <div>
                 <h3 className="text-white font-serif text-lg font-bold">
-                  Angels Palace
+                  A Square Devs
                 </h3>
-                <p className="text-[#D4AF37] text-xs tracking-wider uppercase">
-                  International School
-                </p>
               </div>
             </div>
             <p className="text-white/60 leading-relaxed max-w-md">
@@ -83,7 +80,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-sm">
-            © 2026 Angels Palace International School. All rights reserved.
+            © 2026 A Square Devs. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-white/40 hover:text-[#D4AF37] transition-colors text-sm">

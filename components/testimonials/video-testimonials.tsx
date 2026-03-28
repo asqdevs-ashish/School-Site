@@ -102,7 +102,7 @@ export function VideoTestimonials() {
             Video Testimonials
           </h2>
           <p className="text-[#0A1F44]/70 max-w-xl mx-auto">
-            Watch our parent community share their experiences and stories about life at Angels Palace.
+            Watch our parent community share their experiences and stories about life at A Square Devs.
           </p>
         </motion.div>
 

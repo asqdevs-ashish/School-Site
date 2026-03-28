@@ -16,8 +16,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Angels Palace International School | Nurturing Future Leaders',
-  description: 'Angels Palace International School - A premier institution dedicated to nurturing future leaders and global citizens. Admissions open for Session 2026-27.',
+title: 'A Square Devs | Nurturing Future Leaders',
+description: 'A Square Devs - A premier institution dedicated to nurturing future leaders and global citizens. Admissions open for Session 2026-27.',
   keywords: ['international school', 'education', 'admissions 2026', 'smart classrooms', 'robotics lab', 'sports hub'],
   generator: 'v0.app',
   icons: {

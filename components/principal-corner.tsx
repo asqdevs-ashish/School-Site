@@ -25,7 +25,7 @@ export function PrincipalCorner() {
               <div className="relative w-full h-full bg-gradient-to-br from-[#0A1F44] to-[#1a3a6e] rounded-2xl overflow-hidden">
                 <Image
                   src="/images/principal.jpg"
-                  alt="Principal of Angels Palace International School"
+                  alt="Principal of A Square Devs"
                   fill
                   className="object-cover"
                 />
@@ -58,7 +58,7 @@ export function PrincipalCorner() {
             <div className="relative">
               <Quote className="absolute -top-2 -left-4 w-12 h-12 text-[#D4AF37]/20" />
               <blockquote className="text-lg text-muted-foreground leading-relaxed pl-6 italic">
-                At Angels Palace International School, we believe every child carries within them 
+                At A Square Devs, we believe every child carries within them 
                 the potential to change the world. Our mission is to nurture this potential through 
                 a blend of academic excellence, character development, and global awareness.
                 <br /><br />
